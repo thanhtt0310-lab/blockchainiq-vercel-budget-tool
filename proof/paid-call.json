@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "resourceUrl": "https://www.blockchainiq.co/api/x402/v1/brief",
+  "integrationCommit": "590b76cd2686384e27f4720addf634712cfe9c5d",
+  "transaction": "0xedf9b0652a3f27614834a211874ed5e10b2ab3c6366381871410ce04fdde52d1",
+  "chainId": 8453,
+  "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "payer": "0xfb19d1c483cc9a6645a2a85c36d445eb9c81bc40",
+  "payTo": "0x617da9383fba67e86137bc4924b8b7e400fb7c9e",
+  "amountAtomic": "10000",
+  "amountUsdc": "0.010000",
+  "payerNativeGasWei": "0",
+  "canonicalReceiptSuccessVerified": true,
+  "authorizationUsedAndAdjacentTransferVerified": true,
+  "confirmationsAtVerification": "67",
+  "verifiedAt": "2026-12-01T18:44:12.217Z",
+  "goodsReceivedAndParsed": true,
+  "savedResponseSha256": "5101f6cfd661da2721c8de8a92a1ef6272740de03b38fd7dea456fdc5b884e5d",
+  "dataBinding": "Local response-byte hash only; not a merchant signature or an independent proof of data contents.",
+  "prizeIncomeVerified": false
+}

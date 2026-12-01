@@ -107,6 +107,12 @@ The model input exposes only maxAgeMinutes (1–1440). It cannot select a URL, p
 
 Tests cover the actual SDK invoking the tool, schema rejection before client execution, fixed payment terms, signature recovery, replay/crash guards, disk locking, HTTP failure capture, null/freshness/provenance handling and withholding research from model context. No test contacts a provider or uses a funded wallet.
 
+## Recorded paid demonstration
+
+The published integration completed one real paid `/brief` request on Base on 1 December 2026 (UTC). The native USDC cost was 0.010000, with network gas paid by the facilitator. The transaction is [0xedf9b0652a3f27614834a211874ed5e10b2ab3c6366381871410ce04fdde52d1](https://basescan.org/tx/0xedf9b0652a3f27614834a211874ed5e10b2ab3c6366381871410ce04fdde52d1).
+
+[Sanitized receipt metadata](proof/paid-call.json) records independent canonical receipt verification and a local SHA-256 of the privately saved response. The hash is a local record, not a merchant-signed attestation of the data. Purchased research, signatures and the private journal remain outside this repository. This demonstration does not establish contest acceptance or a prize payment.
+
 ## Contest status and sources
 
 Prepared as an original, AI-assisted entry for the **2026 Happy Holidays Build Contest**, Vercel AI SDK slot. The $100 USDC award is competitive and uncertain; this repository is not a claim of acceptance, payment or endorsement. The numbered rules require an actual paid call and submission by email, and a winning repository must remain public for at least 90 days after payment. Publication and email submission are separate operator actions.
