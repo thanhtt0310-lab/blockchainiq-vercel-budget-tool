@@ -1,0 +1,12 @@
+{
+  "name": "blockchainiq-evidence-brief",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A receipt-bound, source-preserving Blockchain IQ research tool for the Vercel AI SDK.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "exports": "./src/index.mjs",
+  "scripts": { "test": "node --test", "demo": "node examples/offline.mjs", "brief": "node examples/paid.mjs" },
+  "dependencies": { "ai": "7.0.187", "zod": "4.6.7", "viem": "2.58.8" }
+}

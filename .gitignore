@@ -1,0 +1,7 @@
+node_modules/
+.biq-private/
+*.key
+.env
+.env.*
+!.env.example
+coverage/
